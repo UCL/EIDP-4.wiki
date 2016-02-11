@@ -7,6 +7,7 @@ Change to a different directory
 ```
 sudo npm install -g grunt-cli bower yo generator-karma generator-angular
 mkdir eidpangular && cd $_
+gem install compass
 yo angular eidpappjs
 grunt
 ```
